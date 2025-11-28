@@ -1,0 +1,5 @@
+PRODUCT_NAME = to_do_infornet
+
+PRODUCT_BUNDLE_IDENTIFIER = com.example.toDoInfornet
+
+PRODUCT_COPYRIGHT = Copyright © 2025 com.example. All rights reserved.
